@@ -1,0 +1,7 @@
+web-world/
+├── index.html
+├── style.css
+├── script.js
+├── words.json
+├── README.md
+└── .gitignore
