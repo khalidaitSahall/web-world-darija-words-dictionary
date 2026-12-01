@@ -1,0 +1,14 @@
+[
+  {
+    "word": "hello",
+    "meaning": "salam",
+    "example": "Hello, how are you?",
+    "category": "greetings"
+  },
+  {
+    "word": "world",
+    "meaning": "3alam",
+    "example": "Hello world",
+    "category": "general"
+  }
+]
